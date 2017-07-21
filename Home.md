@@ -43,6 +43,8 @@ Welcome to the UnderKnockBack wiki!
 #### Scenes
 * [list the different scenes/screens used in the game]
 * Start Screen/Main Menu Screen
+* Settings
+* Credits
 * Level Selection screen
 - Stadiums: 5 scenes, including tutorial
 
@@ -78,6 +80,7 @@ Welcome to the UnderKnockBack wiki!
 #### Week 1
 _planing your game_
 * [goals for the week]
+* Planning out game
 * Amount of Levels and Characters
 * Function-ality of the Game's Basics
 
