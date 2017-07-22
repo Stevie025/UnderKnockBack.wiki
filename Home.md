@@ -32,7 +32,7 @@ Welcome to the UnderKnockBack wiki!
 #### Level Design
 [describe what a typical level or puzzle would look like]
 * The game will begin with an story. An intro informing the players with a story explaining what happens of those who have been knocked out of the stadium. The pre-level will be an tutorial of how the game is played. 
-- First Level: Begins in an dark room, where only the floor seems visible. 
+- Each level will be in a stadium depending on level, where the player whom controls the character have to play along the campaign fighting " Fallen Characters ".
 
 [Back to top ^](#)
 
@@ -42,11 +42,18 @@ Welcome to the UnderKnockBack wiki!
 
 #### Scenes
 * [list the different scenes/screens used in the game]
-* Start Screen/Main Menu Screen
+* Start Screen/Main Menu Screen with Single Player Button and Multiplayer Button
+- Single Player Button leads to Campaign and Skirmishes
+- Multiplayer Button leads to local multiplayer
 * Settings
+- Controls on sound
 * Credits
-* Level Selection screen
-- Stadiums: 5 scenes, including tutorial
+
+* Campaign Mode
+Level Selection screen
+- First Tutorial ( must complete before beginning )
+- First Story Intro Scene
+
 
 
 #### Controls/Input
@@ -80,14 +87,14 @@ Welcome to the UnderKnockBack wiki!
 #### Week 1
 _planing your game_
 * [goals for the week]
-* Planning out game
-* Amount of Levels and Characters
-* Function-ality of the Game's Basics
+* Paper Prototyping
+* Creating Controls
+
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
-* Finish a simple non-polish version of the game with only one character in play
+* Creating a basic layout of a scene
+* 
 
 #### Week 3
 * [goals for the week]
